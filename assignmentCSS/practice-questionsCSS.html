@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Practice Questions</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Poppins, Roboto, Arial, sans-serif;
+            font-size: 16px;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+
+        .section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .section h2 {
+            color: #333;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+
+        /* Question 1: Change Text Color and Background */
+        .q1-paragraph {
+            color: blue;
+            background-color: lightgrey;
+            padding: 15px;
+            margin: 10px 0;
+        }
+
+        /* Question 2: Use Class and ID Selectors */
+        .box {
+            width: 200px;
+            height: 100px;
+            background-color: lightblue;
+            margin: 10px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid #ccc;
+        }
+
+        #title {
+            color: green;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+
+        /* Question 3: Apply Box Model Properties */
+        .q3-div {
+            width: 250px;
+            padding: 20px;
+            border: 3px solid black;
+            margin: 15px;
+            background-color: #fff3cd;
+        }
+
+        /* Question 4: Fix Box Size Using box-sizing */
+        .q4-div {
+            width: 250px;
+            padding: 20px;
+            border: 3px solid black;
+            margin: 15px;
+            background-color: #d1ecf1;
+            box-sizing: border-box;
+        }
+
+        /* Question 5: Text Formatting Practice */
+        .q5-h1 {
+            text-align: center;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 20px 0;
+        }
+
+        /* Question 6: Font Styling */
+        body {
+            font-family: Poppins, Roboto, Arial, sans-serif;
+            font-size: 16px;
+        }
+
+        /* Question 7: Text Decoration Styling */
+        .q7-link {
+            text-decoration: none;
+            color: #333;
+        }
+
+        .q7-link:hover {
+            text-decoration: underline wavy red;
+        }
+
+        /* Question 8: RGB and Hex Color Practice */
+        .q8-paragraph {
+            color: rgb(255, 0, 0);
+        }
+
+        .q8-heading {
+            background-color: #000000;
+            color: white;
+            padding: 10px;
+        }
+
+        /* Question 9: Padding & Margin Shorthand */
+        .card {
+            padding: 10px 20px;
+            margin: 15px 30px;
+            background-color: #e7f3ff;
+            border: 1px solid #b3d9ff;
+            border-radius: 5px;
+        }
+
+        /* Question 10: Height, Width & Overflow */
+        .q10-div {
+            width: 200px;
+            height: 100px;
+            border: 1px solid #333;
+            padding: 10px;
+            overflow: auto;
+            background-color: #f9f9f9;
+        }
+
+        .description {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 10px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="color: #333; margin-bottom: 30px;">CSS Practice Questions Solutions</h1>
+
+    <!-- Question 1 -->
+    <div class="section">
+        <h2>Q1. Change Text Color and Background</h2>
+        <p class="description">Make paragraph text blue and set background to light grey.</p>
+        <p class="q1-paragraph">This paragraph has blue text color and light grey background.</p>
+    </div>
+
+    <!-- Question 2 -->
+    <div class="section">
+        <h2>Q2. Use Class and ID Selectors</h2>
+        <p class="description">Create a class .box and id #title with specific styles.</p>
+        <div id="title">This is a Title</div>
+        <div class="box">Box with lightblue background</div>
+    </div>
+
+    <!-- Question 3 -->
+    <div class="section">
+        <h2>Q3. Apply Box Model Properties</h2>
+        <p class="description">Div with width, padding, border, and margin.</p>
+        <div class="q3-div">
+            This box has 250px width, 20px padding, 3px solid black border, and 15px margin.
+        </div>
+    </div>
+
+    <!-- Question 4 -->
+    <div class="section">
+        <h2>Q4. Fix Box Size Using box-sizing</h2>
+        <p class="description">Same as Q3 but with box-sizing: border-box.</p>
+        <div class="q4-div">
+            This box has box-sizing: border-box, so padding and border don't increase total width.
+        </div>
+    </div>
+
+    <!-- Question 5 -->
+    <div class="section">
+        <h2>Q5. Text Formatting Practice</h2>
+        <p class="description">Center align, bold, and uppercase h1 text.</p>
+        <h1 class="q5-h1">This is a formatted heading</h1>
+    </div>
+
+    <!-- Question 6 -->
+    <div class="section">
+        <h2>Q6. Font Styling</h2>
+        <p class="description">Use Poppins font with fallbacks (Roboto, Arial, sans-serif) and 16px size.</p>
+        <p style="font-family: Poppins, Roboto, Arial, sans-serif; font-size: 16px;">
+            This text uses Poppins font (or fallback fonts) with 16px size.
+        </p>
+    </div>
+
+    <!-- Question 7 -->
+    <div class="section">
+        <h2>Q7. Text Decoration Styling</h2>
+        <p class="description">Anchor tags without underline by default, red wavy underline on hover.</p>
+        <a href="#" class="q7-link">Hover over this link to see red wavy underline</a>
+    </div>
+
+    <!-- Question 8 -->
+    <div class="section">
+        <h2>Q8. RGB and Hex Color Practice</h2>
+        <p class="description">Use RGB for red text and Hex for black background.</p>
+        <p class="q8-paragraph">This text is red using RGB(255, 0, 0)</p>
+        <h3 class="q8-heading">This heading has black background using Hex #000000</h3>
+    </div>
+
+    <!-- Question 9 -->
+    <div class="section">
+        <h2>Q9. Padding & Margin Shorthand</h2>
+        <p class="description">Use shorthand padding and margin on .card class.</p>
+        <div class="card">
+            This card has padding: 10px 20px and margin: 15px 30px using shorthand.
+        </div>
+    </div>
+
+    <!-- Question 10 -->
+    <div class="section">
+        <h2>Q10. Height, Width & Overflow</h2>
+        <p class="description">Div with 200px width, 100px height, and content overflow handling.</p>
+        <div class="q10-div">
+            <p>This is a box with limited width (200px) and height (100px). When there is more content than the available space, the overflow: auto property allows scrolling. You can see the scrollbar if needed.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        </div>
+    </div>
+
+</body>
+</html>

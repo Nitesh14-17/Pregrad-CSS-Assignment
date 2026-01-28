@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML + CSS Basic Practice</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        .section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .section h2 {
+            color: #333;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+
+        .description {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+
+        /* Q1: Display Inline */
+        .q1-span {
+            display: inline;
+            background-color: #ffeb3b;
+            padding: 5px 10px;
+            margin: 5px;
+        }
+
+        /* Q2: Display Block */
+        .q2-div {
+            display: block;
+            width: 200px;
+            height: 100px;
+            background-color: #2196F3;
+            color: white;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+
+        /* Q3: Inline-Block */
+        .q3-box {
+            display: inline-block;
+            width: 150px;
+            height: 150px;
+            background-color: #FF5722;
+            color: white;
+            margin: 10px;
+            padding: 10px;
+            text-align: center;
+            vertical-align: top;
+            border-radius: 5px;
+        }
+
+        /* Q4: Hide Elements */
+        .q4-hidden-display {
+            display: none;
+            color: red;
+        }
+
+        .q4-hidden-visibility {
+            visibility: hidden;
+            color: blue;
+            background-color: #ccc;
+        }
+
+        /* Q5: RGBA Transparency */
+        .q5-rgba {
+            width: 200px;
+            height: 150px;
+            background-color: rgba(255, 0, 0, 0.5);
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+
+        /* Q6: Opacity */
+        .q6-box {
+            width: 150px;
+            height: 150px;
+            background-color: #4CAF50;
+            color: white;
+            margin: 10px;
+            display: inline-block;
+            text-align: center;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        .q6-box.op-1 {
+            opacity: 0.3;
+        }
+
+        .q6-box.op-2 {
+            opacity: 0.5;
+        }
+
+        .q6-box.op-3 {
+            opacity: 0.8;
+        }
+
+        /* Q7: Percentage Width */
+        .q7-parent {
+            width: 400px;
+            background-color: #e0e0e0;
+            padding: 10px;
+            margin: 10px 0;
+            border: 2px solid #999;
+        }
+
+        .q7-child {
+            width: 50%;
+            background-color: #FFC107;
+            padding: 10px;
+            border: 2px solid #FF9800;
+        }
+
+        /* Q8: em Unit */
+        .q8-div {
+            font-size: 20px;
+            padding: 2em;
+            background-color: #f3e5f5;
+            border: 2px solid #9c27b0;
+            margin: 10px 0;
+        }
+
+        /* Q9: rem Unit */
+        html {
+            font-size: 16px;
+        }
+
+        .q9-paragraph {
+            font-size: 2rem;
+            background-color: #e3f2fd;
+            padding: 10px;
+            margin: 10px 0;
+            border-left: 4px solid #2196F3;
+        }
+
+        /* Q10: Background Image */
+        .q10-div {
+            width: 100%;
+            height: 300px;
+            background-image: url('https://via.placeholder.com/800x600');
+            background-size: cover;
+            background-position: center;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+
+        .code-block {
+            background-color: #f4f4f4;
+            border-left: 4px solid #007bff;
+            padding: 10px;
+            margin: 10px 0;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+    <h1>HTML + CSS Practice Questions (Basic)</h1>
+
+    <!-- Q1: Display Inline -->
+    <div class="section">
+        <h2>Q1. Display: Inline</h2>
+        <p class="description">Two span elements on the same line with inline display.</p>
+        <span class="q1-span">Span 1 - This is inline</span>
+        <span class="q1-span">Span 2 - Also on same line</span>
+        <p style="margin-top: 10px; color: #666;"><strong>Note:</strong> Inline elements do not respect width and height properties.</p>
+    </div>
+
+    <!-- Q2: Display Block -->
+    <div class="section">
+        <h2>Q2. Display: Block</h2>
+        <p class="description">Two div elements on separate lines with fixed width and height.</p>
+        <div class="q2-div">Block Div 1 (200px × 100px)</div>
+        <div class="q2-div">Block Div 2 (200px × 100px)</div>
+        <p style="margin-top: 10px; color: #666;"><strong>Note:</strong> Block elements take the full width available and start on a new line.</p>
+    </div>
+
+    <!-- Q3: Inline-Block -->
+    <div class="section">
+        <h2>Q3. Inline-Block Boxes</h2>
+        <p class="description">3 boxes side by side using display: inline-block.</p>
+        <div class="q3-box">Box 1</div>
+        <div class="q3-box">Box 2</div>
+        <div class="q3-box">Box 3</div>
+        <p style="margin-top: 10px; color: #666;"><strong>Note:</strong> Inline-block elements respect width/height and sit on the same line.</p>
+    </div>
+
+    <!-- Q4: Hide Elements -->
+    <div class="section">
+        <h2>Q4. Hide an Element</h2>
+        <p class="description">Hide paragraph using display: none and visibility: hidden.</p>
+        
+        <p style="margin: 10px 0;"><strong>Using display: none:</strong></p>
+        <p>This paragraph is visible.</p>
+        <p class="q4-hidden-display">This paragraph is hidden with display: none (takes no space).</p>
+        <p>This paragraph is visible after the hidden one.</p>
+
+        <p style="margin: 20px 0;"><strong>Using visibility: hidden:</strong></p>
+        <p>This paragraph is visible.</p>
+        <p class="q4-hidden-visibility">This paragraph is hidden with visibility: hidden (takes space).</p>
+        <p>This paragraph is visible after the hidden one.</p>
+    </div>
+
+    <!-- Q5: RGBA Transparency -->
+    <div class="section">
+        <h2>Q5. RGBA Transparency</h2>
+        <p class="description">Create a div using rgba(255, 0, 0, 0.5).</p>
+        <div class="q5-rgba">
+            This box has RGBA red color with 0.5 opacity (rgba(255, 0, 0, 0.5))
+        </div>
+        <p style="color: #666;"><strong>Note:</strong> RGBA allows you to control transparency with the alpha value (0 = fully transparent, 1 = fully opaque).</p>
+    </div>
+
+    <!-- Q6: Opacity -->
+    <div class="section">
+        <h2>Q6. Opacity Practice</h2>
+        <p class="description">Create 3 boxes with different opacity values.</p>
+        <div class="q6-box op-1">Opacity: 0.3</div>
+        <div class="q6-box op-2">Opacity: 0.5</div>
+        <div class="q6-box op-3">Opacity: 0.8</div>
+        <p style="color: #666; clear: both; padding-top: 10px;"><strong>Note:</strong> Opacity affects the entire element and all its children.</p>
+    </div>
+
+    <!-- Q7: Percentage Width -->
+    <div class="section">
+        <h2>Q7. Percentage Width</h2>
+        <p class="description">Parent div 400px, child div 50%.</p>
+        <div class="q7-parent">
+            Parent: 400px width
+            <div class="q7-child">Child: 50% width = 200px</div>
+        </div>
+        <p style="color: #666;"><strong>Note:</strong> Percentage width is calculated relative to the parent element.</p>
+    </div>
+
+    <!-- Q8: em Unit -->
+    <div class="section">
+        <h2>Q8. em Unit Practice</h2>
+        <p class="description">Div with font-size 20px and padding 2em.</p>
+        <div class="q8-div">
+            This div has font-size: 20px and padding: 2em. Since 1em = 20px, the padding is 40px (2 × 20px).
+        </div>
+        <p style="color: #666;"><strong>Note:</strong> em units are relative to the font-size of the element.</p>
+    </div>
+
+    <!-- Q9: rem Unit -->
+    <div class="section">
+        <h2>Q9. rem Unit Practice</h2>
+        <p class="description">Paragraph with font-size 2rem when html font-size is 16px.</p>
+        <p class="q9-paragraph">This paragraph has font-size: 2rem. Since html font-size is 16px, this text is 32px (2 × 16px).</p>
+        <p style="color: #666;"><strong>Note:</strong> rem units are relative to the root (html) element's font-size, not the parent.</p>
+    </div>
+
+    <!-- Q10: Background Image -->
+    <div class="section">
+        <h2>Q10. Background Image</h2>
+        <p class="description">Div with height 300px and background-size: cover.</p>
+        <div class="q10-div"></div>
+        <p style="color: #666;"><strong>Note:</strong> background-size: cover ensures the image covers the entire div while maintaining aspect ratio.</p>
+    </div>
+
+</body>
+</html>
